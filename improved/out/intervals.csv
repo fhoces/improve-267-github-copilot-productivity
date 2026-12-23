@@ -1,0 +1,6 @@
+method,low_pct,high_pct
+pooled t (default),21.95,89.57
+Welch t,21.51,90.02
+"pooled, 1.96",22.55,88.97
+"delta method, 1.96",38.93,72.59
+"bootstrap by group, percentiles",34.83,69.18

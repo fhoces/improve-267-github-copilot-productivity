@@ -1,0 +1,7 @@
+term,ours_5_covariates,ours_se,printed_8_covariates,printed_se,sign
+(Intercept),99.36,186.88,78.01,67.84,same
+Programming experience (years),3.82,13.81,8.23,4.36,same
+Hours of programming per day,-7.20,14.74,-11.7,4.74,same
+Age: 25-44,-85.51,99.44,-74.55,33.52,same
+Language Preference: Java,-151.36,112.79,-11.77,33.16,same
+Language Preference: Python,19.02,145.51,22.9,42.19,same

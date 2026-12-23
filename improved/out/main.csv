@@ -1,0 +1,17 @@
+quantity,value
+completers_treated,35
+completers_control,35
+mean_minutes_treated,71.171429
+mean_minutes_control,160.885714
+reduction_pct,55.7627
+p_pooled,0.001585
+p_welch,0.002106
+ci_low_pct,21.9508
+ci_high_pct,89.5747
+above_300_treated,0
+above_300_control,4
+without_above_300_reduction_pct,38.181
+without_above_300_p_pooled,0.002171
+success_gap_points,7.778
+success_low,-0.0980
+success_high,0.2535

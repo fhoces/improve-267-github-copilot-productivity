@@ -1,0 +1,12 @@
+choice	options	chosen	why	place in the paper; when set
+sample	every record of the posted file; without the times above 300 minutes	every record	the paper keeps the four outliers in its headline	p. 5; before the run
+treated	column Treat as posted; move the five who started without Copilot	as posted	the file does not mark the five	p. 3; before the run
+test	pooled variance; Welch	pooled, Welch shown	not stated; arithmetic on the printed p-value and interval favours pooled	p. 5; before the run
+interval of the reduction	difference over a fixed control mean; Welch; 1.96; delta method; bootstrap	difference over a fixed control mean, pooled t	not stated; the printed width fits only this family. Delta method and bootstrap give much narrower intervals	p. 5; before the run
+bins of Figure 6	25 minutes, left edge included	as stated	width read off the image; the edge rule is the default of the usual histogram functions	p. 17; width set before the run, edge rule when the code was written
+bins of Figure 5	experience by 2 years, hours by 1 hour centred on the number	as stated	read off the image	p. 16; when the code was written
+numbers assigned	take 45 and 50 from the paper	taken as printed	the file holds completers only	p. 5; before the run
+success rate interval	normal, unpooled	as stated	not stated	p. 6; when the code was written
+Table 1, treated share	35 of 70; 45 of 95	35 of 70	the regression can only use people with a time	p. 6; before the run
+Table 1, language Java	Java as written; JavaScript	JavaScript	CHANGED AFTER THE FIRST RUN: the choice set before the run was Java as written, and nobody in the file names Java as favourite (46 name JavaScript). No verdict rests on Table 1	p. 6; after the first run
+diagnostic of the 36th control	none; one more control time from 75 to 99 minutes	added	ADDED AFTER THE FIRST RUN to explain the misses on the p-value and the interval; changes no result	p. 17; after the first run

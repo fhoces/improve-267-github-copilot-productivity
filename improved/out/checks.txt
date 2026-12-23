@@ -1,0 +1,22 @@
+PASS  MAIN  mean minutes, treated: ours 71.1714, printed 71.17
+PASS  MAIN  mean minutes, control: ours 160.8857, printed 160.89
+PASS  MAIN  reduction in percent: ours 55.763, printed 55.8
+PASS  S1    completers, treated: ours 35, printed 35
+PASS  S1    completers, control: ours 35, printed 35
+MISS  S2    p-value, pooled t-test: ours 0.00159, printed 0.0017
+      S2    p-value, Welch, for information: 0.00211
+MISS  S3    interval of the reduction, low end: ours 21.95, printed 21
+MISS  S3    interval of the reduction, high end: ours 89.57, printed 89
+PASS  S4    times above 300 minutes, control and treated: ours 4 and 0, printed 4 and 0
+PASS  S5    robust without the times above 300: reduction and p: ours 38.2 percent, p 0.0022, printed robust, no number
+PASS  S6    Figure 6, treated, people in the bars: ours 35, printed 35
+MISS  S6    Figure 6, control, people in the bars: ours 35 (minutes 75 to 100: 4 against 5), printed 36
+MISS  S7    success rate, points higher: ours 7.78, printed 7
+MISS  S7    success rate, interval: ours -0.098 to 0.254, printed -0.11 to 0.25
+PASS  S8    percent aged 25 to 34: ours 67.1, printed most
+MISS  S8    average years of experience: ours 4.93, printed 6
+MISS  S8    average hours of coding a day: ours 6.79, printed 9
+PASS  S9    Figure 5, bars higher than the authors' (70 people against 105): ours 0, printed 0
+
+MAIN OUTPUT: MATCH
+Table 1 has no verdict: three of its eight covariates are not in the posted file.

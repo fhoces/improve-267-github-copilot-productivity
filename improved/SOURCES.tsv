@@ -1,0 +1,2 @@
+file	address	date	bytes	sha256	licence	note
+inputs/authors/Copilot_data_complete.csv	https://www.sidapeng.com/s/Copilot-Productivity-Study_Raw-Data-Copilot_data_complete.csv	2026-12-23	3463	0db61155f660a1db701fe988307756812c7a0f223584b4f8ad44caa0994451e8	none stated	records of 70 participants; fetched by code/00_fetch.py, not to be copied into a repository
